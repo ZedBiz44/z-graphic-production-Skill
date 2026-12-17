@@ -35,6 +35,8 @@ For the social-post workflow, settle the social post text first. Create or sourc
 - Reuse approved copy, brand assets, references, and prior decisions. Do not invent logos, testimonials, prices, offers, legal claims, or brand rules.
 - Keep text out of generated image pixels when an available layout tool can add it more reliably.
 - Preserve editability when practical. Save reusable work outside temporary generation folders.
+- Filing: hand every save to `z-files-folders` with the owner, the existing assignment folder, the file purpose (source, working, review, approved or record) and its status. Do not pick folder names or create a new folder scheme here. Production graphics live in Z1GC-Graphic-Creation-Files in the Z-Operations shared drive; business records stay with the venture or client.
+
 - Existing approval for the provider, cost, and destination carries through the approved job. Ask again only when the scope, cost, account, or destination materially changes.
 
 ZedBiz owns this portable workflow. Each runtime's tool requirements and operating restrictions still apply. Read [runtime adapters](references/runtime-adapters.md) when the available generation or editing tool is unclear.
